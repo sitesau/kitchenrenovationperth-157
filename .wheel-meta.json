@@ -1,0 +1,22 @@
+{
+  "wheel_id": 990,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationperth-157",
+  "project": "kitchen-renovators-perth-b6c0a0d6a9d271b19c6ab759c743f48490050b",
+  "parent_t1_ref": "kitchenrenovationperth-013",
+  "node_role": "buffer",
+  "money_target": "kitchenrenovationperth.com.au",
+  "primary_kw": "kitchen renovators perth",
+  "intended_url": "https://sitesau.github.io/kitchenrenovationperth-157/",
+  "tier": "T2",
+  "writeback_nonce": "8643c9c5e0211388",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/kitchen-renovators-perth-013/",
+      "anchor": "more on kitchen renovators perth",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
